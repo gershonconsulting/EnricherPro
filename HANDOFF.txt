@@ -81,6 +81,8 @@ Secrets / env vars  : MILLIONVERIFIER_API_KEY (Cloudflare Pages secret,
 
 4. PENDING  [TODO]
 ----------------------------------------------------------------
+- 2026-12-24: a credentials file was removed from backend/ (nothing loaded
+  it). NOT done: rotate the Snov.io API secret in the Snov.io account.
 - Olivier must supply the MILLIONVERIFIER_API_KEY value (about 10,500
   credits) into the Pages secret - Charles can set it in the dashboard.
 - Confirm the Pages project exists, builds green, and enricherpro.com is
